@@ -132,6 +132,7 @@ const lecons = [
   { slug:'lecon-6', title:'Leçon 6', sujet:'Pronoms possessifs, verbes intransitifs' },
   { slug:'lecon-7', title:'Leçon 7', sujet:'Verbes transitifs : hamtu' },
   { slug:'lecon-8', title:'Leçon 8', sujet:'Verbes transitifs : marû' },
+  { slug:'lecon-9', title:'Leçon 9', sujet:'Préfixes verbaux' },
 ];
 
 /* ── Les rangées de la page d'accueil ──────────────────
@@ -143,7 +144,7 @@ const lecons = [
 
 const projets = [
   { label:'LearnSumerian', route:'lecons',
-    note:'Notes de travail sur "Learn to Read Ancient Sumerian"', meta:'8 leçons' },
+    note:'Notes de travail sur "Learn to Read Ancient Sumerian"', meta:'9 leçons' },
   { label:'Hayes', route:'hayes',
     note:'Notes de travail sur la grammaire de Hayes.' },
   { label:'CDLI', route:'cdli',
