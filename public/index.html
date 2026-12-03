@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Eduba · Eric Mottay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Cuneiform&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fff;--creux:#f5ede4;--bord:#e0cdbf;--text:#2c2018;--muted:#6b5744;--accent:#a04a26}
+@media (prefers-color-scheme: dark){:root{--bg:#131211;--creux:#1b1917;--bord:#2c2825;--text:#eae5dd;--muted:#8f8880;--accent:#cf8156}}
+html{font-size:17px}
+body{font-family:'Source Serif 4',Georgia,serif;background:var(--bg);color:var(--text);line-height:1.65}
+main{max-width:40rem;margin:0 auto;padding:2.8rem 16px 6rem}
+.mono{font-family:'IBM Plex Mono',Consolas,monospace}
+.top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:2.6rem}
+.glyphes{font-family:'Noto Sans Cuneiform','Segoe UI Historic',serif;font-size:2rem;color:var(--accent);line-height:1}
+.langs button{font:500 .7rem 'IBM Plex Mono',monospace;letter-spacing:.1em;background:none;border:1px solid var(--bord);color:var(--muted);padding:.25rem .55rem;cursor:pointer}
+.langs button.on{color:var(--accent);border-color:var(--accent)}
+h1{font-size:1.95rem;font-weight:600;line-height:1.15;letter-spacing:-.012em}
+.sous{font:.7rem 'IBM Plex Mono',monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-top:.6rem}
+h2{font:500 .62rem 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);margin:3rem 0 1rem}
+p{margin-bottom:1rem}
+a{color:var(--accent);text-underline-offset:3px}
+ul{list-style:none}
+li{padding:.55rem 0;border-top:1px solid var(--bord)}
+li:last-child{border-bottom:1px solid var(--bord)}
+.cote{font:.7rem 'IBM Plex Mono',monospace;color:var(--muted);letter-spacing:.04em}
+.todo{background:var(--creux);outline:1px dashed var(--accent);padding:0 .2em}
+[lang=en] .fr,[lang=fr] .en{display:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <div class="glyphes">𒂍𒁾𒁀</div>
+    <div class="langs"><button data-l="fr">FR</button> <button data-l="en">EN</button></div>
+  </div>
+
+  <h1>Eric Mottay</h1>
+  <div class="sous fr">Textes sumériens</div>
+  <div class="sous en">Sumerian texts</div>
+
+  <h2 class="fr">Présentation</h2>
+  <h2 class="en">About</h2>
+  <p class="fr">Je travaille depuis plus de vingt ans sur les technologies laser, et aujourd'hui sur l'apprentissage automatique. Je lis des textes sumériens depuis 2025. Ce site rassemble mes lectures publiées au CDLI et un projet de lecture automatique des tablettes.</p>
+  <p class="en">I have worked on laser technologies for more than twenty years, and now work on machine learning. I have been reading Sumerian texts since 2025. This site brings together my readings published by CDLI and a project on the automatic reading of tablets.</p>
+
+  <h2 class="fr">Lectures acceptées au CDLI</h2>
+  <h2 class="en">Readings accepted by CDLI</h2>
+  <ul>
+    <li><a href="https://cdli.earth/artifacts/331040">P331040</a> <span class="cote">· ITT 5, 9498</span></li>
+    <li><a href="https://cdli.earth/artifacts/391102">P391102</a> <span class="cote">· ITT 5, 6700</span> <span class="fr">Reçu de cuivre</span><span class="en">Receipt for copper</span></li>
+    <li><a href="https://cdli.earth/artifacts/391105">P391105</a> <span class="cote">· ITT 5, 6720</span> <span class="fr">Reçu de vêtement</span><span class="en">Receipt for garment</span></li>
+  </ul>
+  <p style="margin-top:1rem"><a href="https://cdli.earth/authors/2947" class="fr">Ma page d'auteur au CDLI</a><a href="https://cdli.earth/authors/2947" class="en">My CDLI author page</a></p>
+
+  <h2 class="fr">Projet en cours</h2>
+  <h2 class="en">Ongoing project</h2>
+  <p><b class="fr">Lire une tablette par apprentissage automatique</b><b class="en">Reading a tablet with machine learning</b></p>
+  <p class="fr">Ce projet produit la translittération d'une tablette à partir de sa copie, le dessin au trait de l'éditeur. Cinq modèles indépendants font chacun une partie de l'analyse. Un LLM arbitre entre leurs lectures. Il est relié par un serveur MCP au corpus du CDLI, au dictionnaire ePSD2 et aux grammaires, et justifie chaque arbitrage par une source vérifiable.</p>
+  <p class="en">This project produces the transliteration of a tablet from its copy, the editor's line drawing. Five independent models each do part of the analysis. An LLM arbitrates between their readings. It is connected through an MCP server to the CDLI corpus, the ePSD2 dictionary and the grammars, and justifies each decision with a verifiable source.</p>
+  <p class="fr">Pourquoi ? Des modèles ont été proposés pour reconnaître les signes sur des photographies, ou pour traduire une translittération déjà établie. Aucun ne va encore de la tablette au texte lu.</p>
+  <p class="en">Why? Models have been proposed to recognise signs on photographs, or to translate an existing transliteration. None yet goes from the tablet to the read text.</p>
+  <p class="fr">Exemple : une tablette d'Umma de l'époque d'Ur III, <a href="https://cdli.earth/artifacts/106650">P106650</a>. Par rapport à l'édition du CDLI, la reconnaissance des signes est exacte à 97,5 %, et la translittération à 92,5 %.</p>
+  <p class="en">Example: an Ur III tablet from Umma, <a href="https://cdli.earth/artifacts/106650">P106650</a>. Compared with the CDLI edition, sign recognition is 97.5% correct, and the transliteration 92.5%.</p>
+  <figure style="margin:1.6rem 0">
+    <img src="P106650_figure1_v12.png" alt="P106650" style="width:100%;height:auto;display:block;border:1px solid var(--bord)">
+    <figcaption class="cote" style="margin-top:.5rem"><span class="fr">P106650 : copie originale et tablette reconstruite.</span><span class="en">P106650: original copy and reconstructed tablet.</span></figcaption>
+  </figure>
+  <p class="fr">L'arbitrage sait par exemple restituer un signe manquant :</p>
+  <p class="en">For example, the arbitration can restore a missing sign:</p>
+  <div class="cote" style="margin-bottom:.3rem"><span class="fr">Sortie du modèle :</span><span class="en">Model output:</span></div>
+  <pre style="font:.85rem 'Courier New',Courier,monospace;white-space:pre-wrap;border:1px solid var(--bord);padding:.7rem .9rem;margin-bottom:1rem">Row 1, end of the row: room for one sign after gu2. Restored [tar](?): ugula gu2-tar is in 114 corpus lines.</pre>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:eric.mottay@eduba.fr">eric.mottay@eduba.fr</a></p>
+  <p><span class="fr">Apprentissage automatique et lasers : </span><span class="en">Machine learning and lasers: </span><a href="https://h-nu.net">h-nu.net</a></p>
+</main>
+<script>
+const set=l=>{document.documentElement.lang=l;document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l))};
+document.querySelectorAll('.langs button').forEach(b=>b.onclick=()=>set(b.dataset.l));
+set((navigator.language||'fr').startsWith('fr')?'fr':'en');
+</script>
+</body>
+</html>
