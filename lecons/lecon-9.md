@@ -1,41 +1,53 @@
-# Leçon 8 – Verbes transitifs : Maru
+# Leçon 9 – Préfixes verbaux
 
 ## Résumé
 
-**Verbes transitifs**
 
-Les verbes transitifs au présent/futur (Maru) sond formés avec des suffixes similaires à ceux des verbes intransitif
 
-| Personne | Préfixe  | Exemple            |
+Il existe deux types de préfixes avant une chaîne verbale: préfixe de conjugaison et préfixe modal. 
+
+**Préfixes de conjugaison**
+Les préfixes de conjugaison présentent certaines tendances.
+
+| Préfixe | Animé  | Transitif?            |
 | -------- | -------- | ------------------ |
-| SG 1     | /-en/    | *i3-la2-en*        |
-| SG 2     | /-en/    | *i3-la2-en*        |
-| SG 3     | /-e/     | *i3-la2-e*         |
-| PL 1     | /-enden/ | *i3-la2-en-de3-en* |
-| PL 2     | /-enzen/ | *i3-la2-en-ze2-en* |
-| PL 3     | /-e-ne/  | *i3-la2-e-ne *     |
+| /mu-/     | Animé   | transitif       |
+| /bi<sub>2</sub>- |      | transitif        |
+| /ba-/    | inanimé   | intransitif/passif        |
+| /i3-/  | | habituellement neutre ou intransitif |
+
+**PRéfixes modeaux**
+Les préfixes de conjugaison présentent certaines tendances.
+
+| Préfixe | exemple  | Transitif?            |
+| -------- | -------- | ------------------ |
+| /nu-/     | Non, pas   | négatif     |
+| /ga- | que je/nous    | cohortatif     |
+| /he<sub>2</sub>-/    | qu'il  | précatif       |
+
+
+
 
 ## Vocabulaire
 
-| Sumérien                         | Cunéiforme | Français                 |
-| -------------------------------- | ---------- | ------------------------ |
-| *abzu*                           | 𒍪𒀊       | Abzu                     |
-| *alim*                           | 𒄋         | bison                    |
-| *a-nun-na*                       | 𒀀𒉣𒈾     | les dieux Anunna         |
-| *bur-ᵈen-zu*                     | 𒁓𒀭𒂗𒍪   | Bur-Suen                 |
-| *ᵈdumu-zi*                       | 𒀭𒌉𒍣     | Dumuzi                   |
-| *e<sub>2</sub>-ḫur-saĝ*          | 𒂍𒄯𒊕     | temple Eḫursaĝ           |
-| *e<sub>2</sub>-kur*              | 𒂍𒆳       | temple Ekur              |
-| *e<sub>2</sub>-maḫ*              | 𒂍𒈤       | temple Emaḫ              |
-| *e-ne*                           | 𒂊𒉈       | il, elle                 |
-| *lamma*                          | 𒆗         | figurine, divinité       |
-| *me-lim<sub>4</sub>*             | 𒈨𒉈       | splendeur effrayante     |
-| *men*                            |            | couronne, tiare          |
-| *ne-saĝ*                         | 𒉈𒊕       | offrande des prémices    |
-| *ni<sub>2</sub>*                 | 𒉎         | peur                     |
-| *nindaba*                        |            | offrande (de nourriture) |
-| *ᵍⁱpisaĝ*                        |            | panier de roseau         |
-| *sed<sub>4</sub>*                |            | (être) froid             |
+| Sumérien     | Cunéiforme | Français                  |
+| ------------ | ---------- | ------------------------- |
+| *a2*         | 𒀉         | arme, pouvoir             |
+| *a2--ag2*    | 𒀉𒉘       | commander                 |
+| *g̃eštin*    | 𒃾         | vin                       |
+| *h̬ul2*      | 𒄾         | se réjouir                |
+| *kal*        | 𒆗         | rare, précieux            |
+| *kaskal*     | 𒆜         | route, voyage             |
+| *kis--us2*   | 𒆠𒍑       | poser au sol, établir     |
+| *maš2*       | 𒈧         | bouc                      |
+| *maškim*     | 𒉺𒁽       | administrateur            |
+| *me*         | 𒈨         | puissance divine          |
+| *mes*        | 𒈩         | héro                      |
+| *mu*         | 𒈬         | nom, texte, année         |
+| *šu--dab5*   | 𒋗𒆪       | capturer                  |
+| *šu--gid2*   | 𒋗𒁍       | examiner (les entrailles) |
+| *šu-mu2*     | 𒋗𒊬       | prier                     |
+| *šu-nig̃in2* | 𒋗𒆸       | faire un aller-retour     |
 
 ## Exercices
 
