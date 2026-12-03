@@ -1,0 +1,6 @@
+# eduba.fr et www.eduba.fr affichent la page publique (dossier public).
+# mon.eduba.fr affiche le site perso, inchangé.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^(www\.)?eduba\.fr$ [NC]
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^(.*)$ /public/$1 [L]
