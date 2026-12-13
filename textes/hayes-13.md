@@ -40,7 +40,7 @@ lugal uri<sub>5</sub><sup>ki</sup>-ma
 
 <span class="app">10</span> <span class="signe">𒈗𒆠𒉘𒍑𒉌𒅕</span><br>lugal ki-ag<sub>2</sub>-ga<sub>2</sub>-ni-ir
 
-<span class="app">11</span> <span class="signe">𒁀𒁹𒀊𒆠𒉘𒍑𒉌</span><br>ba-X-ab ki-ag<sub>2</sub>-ir
+<span class="app">11</span> <span class="signe">𒁀𒁹𒀊𒆠𒉘𒍑𒉌</span><br>Abzu ki-ag<sub>2</sub>-ni
 
 <span class="app">12</span> <span class="signe">𒈬𒈾𒆕</span><br>mu-na-du
 
@@ -63,9 +63,9 @@ roi d'Ur,
 roi des quatre coins  
 Enki
 his beloved master
-his beloved XXX
+his beloved Abzu
 a construit
 
 ## Traduction suivie
 
-Amar-Suen, dont Enlil a appelé le nom à Nippur, l'assistant du temple d'Enlil, le mâle fort, roi d'Ur, roi des quatre coins. Pour enki son maître bien-aimé, il a construit son bien aimé XXX.
+Amar-Suen, dont Enlil a appelé le nom à Nippur, l'assistant du temple d'Enlil, le roi puissant, roi d'Ur, roi des quatre coins. Pour Enki son maître bien-aimé, il a construit son bien aimé Abzu.
