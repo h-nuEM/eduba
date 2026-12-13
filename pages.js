@@ -44,7 +44,9 @@ const textes = [
   { slug:'hayes-10',         title:'Hayes 10',                          tag:'hayes',      source:'Hayes',                   cdli:'P226717',  date:'2026-08-07', edition:null, ready:true },
   { slug:'hayes-11',         title:'Hayes 11',                          tag:'hayes',      source:'Hayes',                   cdli:'P432157',  date:'2026-08-10', edition:null, ready:true },
   { slug:'hayes-11a',        title:'Hayes 11a',                         tag:'hayes',      source:'Hayes',                   cdli:'P247518',  date:'2026-09-05', edition:null, ready:true },
-  { slug:'hayes-12a',        title:'Hayes 12b',                         tag:'hayes',      source:'Hayes',                   cdli:'P226663',  date:'2026-09-06', edition:null, ready:true },
+  { slug:'hayes-12a',        title:'Hayes 12a',                         tag:'hayes',      source:'Hayes',                   cdli:'P226663',  date:'2026-09-06', edition:null, ready:true },
+  { slug:'hayes-12b',        title:'Hayes 12b',                         tag:'hayes',      source:'Hayes',                   cdli:'P226457',  date:'2026-09-06', edition:null, ready:true },
+
 
   /* ── CDLI : les lectures acceptées au catalogue ─────
      La liste vient de la page d'auteur, cdli.earth/authors/2947.
@@ -68,7 +70,6 @@ const textes = [
   { slug:'p315432',          title:'Unknown - P315432',                 tag:'divers',     source:'CDLI',                    cdli:'P315432',  date:'2026-02-07', edition:null, ready:true },
   { slug:'p391103',          title:'P391103',                           tag:'divers',     source:'CDLI',                    cdli:'P391103',  date:'2026-02-11', edition:null, ready:true },
   { slug:'p507781',          title:'P507781',                           tag:'divers',     source:'CDLI',                    cdli:'P507781',  date:'2026-09-22', edition:null, ready:true },
-  { slug:'p214737',          title:'P214737',                           tag:'divers',     source:'CDLI',                    cdli:'P214737',  date:'2026-11-06', edition:null, ready:true },
   { slug:'p214737',          title:'P214737',                           tag:'divers',     source:'CDLI',                    cdli:'P214737',  date:'2026-11-06', edition:null, ready:true },
 ];
 
