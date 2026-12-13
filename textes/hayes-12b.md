@@ -1,13 +1,13 @@
-# Hayes 12
+# Hayes 12b
 
 ## Source
 
-[CDLI P226663](https://cdli.earth/artifacts/226663)
+[CDLI P226457](https://cdli.earth/artifacts/226457)
 
 ## Planches
 
-![Copie](images/P226663_l.jpg)
-![Photo](images/P226663.jpg)
+![Copie](images/P226457_l.jpg)
+![Photo](images/P226457.jpg)
 
 ## Texte
 
@@ -42,7 +42,7 @@ lugal an-ub-da limmu<sub>2</sub>-ba
 
 | Sumérien | Cunéiforme | Français |
 |---|---|---|
-|          |            |          |
+| pad3 | 𒅆𒊒 | appeler, nommer |
 
 ## Traduction
 
