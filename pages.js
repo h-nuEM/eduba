@@ -45,7 +45,9 @@ const textes = [
   { slug:'hayes-11',         title:'Hayes 11',                          tag:'hayes',      source:'Hayes',                   cdli:'P432157',  date:'2026-08-10', edition:null, ready:true },
   { slug:'hayes-11a',        title:'Hayes 11a',                         tag:'hayes',      source:'Hayes',                   cdli:'P247518',  date:'2026-09-05', edition:null, ready:true },
   { slug:'hayes-12a',        title:'Hayes 12a',                         tag:'hayes',      source:'Hayes',                   cdli:'P226663',  date:'2026-09-06', edition:null, ready:true },
-  { slug:'hayes-12b',        title:'Hayes 12b',                         tag:'hayes',      source:'Hayes',                   cdli:'P226457',  date:'2026-12-13', edition:null, ready:true },
+  { slug:'hayes-12b',        title:'Hayes 12b',                         tag:'hayes',      source:'Hayes',                   cdli:'P226457',  date:'2026-12-12', edition:null, ready:true },
+  { slug:'hayes-13',         title:'Hayes 13',                          tag:'hayes',      source:'Hayes',                   cdli:'P226295',  date:'2026-12-13', edition:null, ready:true },
+
 
 
   /* ── CDLI : les lectures acceptées au catalogue ─────

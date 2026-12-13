@@ -30,7 +30,7 @@ saŋ-us<sub>2</sub>
 e<sub>2</sub> <sup>d</sup>en-lil<sub>2</sub>-ka
 
 <span class="app">7</span> <span class="signe">𒍑𒆗𒂵</span><br>
-nita-kal-ga
+nita-kalag-ga
 
 <span class="app">8</span> <span class="signe">𒈗𒋀𒀊𒆠𒈠</span><br>
 lugal urim<sub>5</sub><sup>ki</sup>-ma
@@ -52,7 +52,7 @@ Enlil
 a appelé son nom,  
 protecteur
 du temple d'Enlil,  
-l'hoome puissant,  
+l'homme puissant,  
 roi d'Ur,  
 roi des quatre coins.
 
