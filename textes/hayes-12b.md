@@ -7,7 +7,6 @@
 ## Planches
 
 ![Copie](images/P226457_l.jpg)
-![Photo](images/P226457.jpg)
 
 ## Texte
 
@@ -30,13 +29,12 @@ saŋ-us<sub>2</sub>
 e<sub>2</sub> <sup>d</sup>en-lil<sub>2</sub>-ka
 
 <span class="app">7</span> <span class="signe">𒍑𒆗𒂵</span><br>
-nita-kal-ga
+nita-kalag-ga
 
 <span class="app">8</span> <span class="signe">𒈗𒋀𒀊𒆠𒈠</span><br>
 lugal urim<sub>5</sub><sup>ki</sup>-ma
 
-<span class="app">9</span> <span class="signe">𒈗𒀭𒌒𒁕𒇹𒁀</span><br>
-lugal an-ub-da limmu<sub>2</sub>-ba
+<span class="app">9</span> <span class="signe">[𒈗]𒀭𒌒𒁕𒇹𒁀</span><br>[lugal] an-ub-da limmu<sub>2</sub>-ba
 
 ## Vocabulaire
 
@@ -52,7 +50,7 @@ Enlil
 a appelé son nom,  
 protecteur
 du temple d'Enlil,  
-l'hoome puissant,  
+l'homme puissant,  
 roi d'Ur,  
 roi des quatre coins.
 
