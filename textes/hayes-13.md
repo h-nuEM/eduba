@@ -2,7 +2,7 @@
 
 ## Source
 
-[CDLI P226295](https://cdli.earth/artifacts/226295)
+<a href="https://cdli.earth/artifacts/226295" target="_blank">CDLI P226295</a>
 
 ## Planches
 
@@ -40,7 +40,7 @@ lugal uri<sub>5</sub><sup>ki</sup>-ma
 
 <span class="app">10</span> <span class="signe">𒈗𒆠𒉘𒍑𒉌𒅕</span><br>lugal ki-ag<sub>2</sub>-ga<sub>2</sub>-ni-ir
 
-<span class="app">11</span> <span class="signe">𒁀𒁹𒀊𒆠𒉘𒍑𒉌</span><br>Abzu ki-ag<sub>2</sub>-ni
+<span class="app">11</span> <span class="signe">𒍪𒀊𒆠𒉘𒍑𒉌</span><br>Abzu ki-ag<sub>2</sub>-ni
 
 <span class="app">12</span> <span class="signe">𒈬𒈾𒆕</span><br>mu-na-du
 
@@ -49,6 +49,7 @@ lugal uri<sub>5</sub><sup>ki</sup>-ma
 | Sumérien | Cunéiforme | Français |
 |---|---|---|
 | pad3 | 𒅆𒊒 | appeler, nommer |
+| abzu | <a href="https://oracc.museum.upenn.edu/epsd2/sux/o0149232" target="_blank">𒍪𒀊</a> | Temple d'<a href="https://fr.wikipedia.org/wiki/Aps%C3%BB" target="_blank">Abzu</a> |
 
 ## Traduction
 
@@ -61,9 +62,9 @@ du temple d'Enlil,
 le roi puissant,  
 roi d'Ur,  
 roi des quatre coins  
-Enki
-his beloved master
-his beloved Abzu
+pour Enki
+son maître bien aimé
+son bien-aimé Adzu
 a construit
 
 ## Traduction suivie
